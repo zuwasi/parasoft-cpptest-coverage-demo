@@ -1,2 +1,6 @@
 build/
 license.properties
+.coverage/
+.settings/
+.project
+.cproject
