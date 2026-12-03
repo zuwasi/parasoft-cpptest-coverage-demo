@@ -1,0 +1,28 @@
+# license.properties.example
+# Copy this file to license.properties in the project root and fill in your
+# Parasoft license settings. C/C++test needs a valid license when it
+# generates the coverage report (step 3); building and running the
+# instrumented application does not need a license.
+#
+# --- Option A: network license from a Parasoft DTP server (recommended) ---
+parasoft.eula.accepted=true
+cpptest.license.use_network=true
+cpptest.license.network.edition=server_compliance_edition
+dtp.url=https://dtp.mycompany.com:8443
+dtp.user=admin
+dtp.password=<encoded password, see note below>
+
+# --- Option B: local license (password-locked license key) ---
+# parasoft.eula.accepted=true
+# cpptest.license.use_network=false
+# cpptest.license.local.password=<password from your Parasoft license>
+
+# Notes:
+# - To get the machine id used by local licenses, run:
+#     "$CPPTEST_HOME/cpptestcli" -machineId
+# - The dtp.password value must be encoded with the Parasoft password
+#   encoder. The easiest way to obtain it: configure the license once in
+#   the C/C++test GUI (or copy the value from an existing working
+#   cpptestcli.properties / Eclipse installation), then copy that line here.
+# - license.properties is read by scripts/03_generate_report.sh through the
+#   cpptestcli -localsettings option.

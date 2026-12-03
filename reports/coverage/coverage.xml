@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Coverage ver="2" toolVer="2026.1.3" execEnv="linux_x86_64" hasViols="false" project="" buildId="2026-12-02" climode="true" toolDispName="C/C++test" prjModule="cpptest-coverage-demo" toolId="c++test" machine="AI-logic-lab" tag="${scontrol_branch}-linux_x86_64" time="2026-12-02T21:37:26+02:00" id="1796538042009" lang="en" user="danie" toolName="DTP Engine for C/C++">
+	<TestParameters cmdLn="cpptestcli -localsettings /home/danie/cpptest-coverage-demo/license.properties -config builtin://Coverage -module /home/danie/cpptest-coverage-demo -input /home/danie/cpptest-coverage-demo/build/cpptest-coverage/shipcalc/shipcalc.clog -report /home/danie/cpptest-coverage-demo/reports/coverage"/>
+	<TestConfig machine="AI-logic-lab" pseudoUrl="builtin://Coverage" name="Coverage" user="danie"/>
+	<VersionInfos>
+		<VersionInfo id="LC" ver="1"/>
+	</VersionInfos>
+	<Repositories/>
+	<Locations>
+		<Loc locRef="1" projId="cpptest-coverage-demo" project="cpptest-coverage-demo" resProjPath="src/batch.c" uri="file:/home/danie/cpptest-coverage-demo/src/batch.c" projPath="/cpptest-coverage-demo" hash="-1083057814"/>
+		<Loc locRef="2" projId="cpptest-coverage-demo" project="cpptest-coverage-demo" resProjPath="src/parser.c" uri="file:/home/danie/cpptest-coverage-demo/src/parser.c" projPath="/cpptest-coverage-demo" hash="1421209064"/>
+		<Loc locRef="3" projId="cpptest-coverage-demo" project="cpptest-coverage-demo" resProjPath="src/pricing.c" uri="file:/home/danie/cpptest-coverage-demo/src/pricing.c" projPath="/cpptest-coverage-demo" hash="-1758469860"/>
+		<Loc locRef="4" projId="cpptest-coverage-demo" project="cpptest-coverage-demo" resProjPath="src/main.c" uri="file:/home/danie/cpptest-coverage-demo/src/main.c" projPath="/cpptest-coverage-demo" hash="2140114981"/>
+	</Locations>
+	<Tests>
+		<Test testRef="1" id=""/>
+	</Tests>
+	<CoverageData type="LC">
+		<CvgData locRef="1">
+			<Stats>
+				<Item itemRef="1" id="c8103b36_run_batch" name="run_batch" hash="111410755"/>
+				<Item itemRef="2" id="c8103b36_WhomeWdanieWcpptestWcoverageWdemoWsrcWbatchWc|print_quote_row" name="print_quote_row" hash="-684526664"/>
+				<Item itemRef="3" id="c8103b36_WhomeWdanieWcpptestWcoverageWdemoWsrcWbatchWc|print_batch_summary" name="print_batch_summary" hash="746296950"/>
+			</Stats>
+			<Static>
+				<StatCvg itemRef="1" elems="39 41 42 43 44 47 48 49 51 52 55 56 57 59 61 62 65 67 68 69 70 71 72 73 76 77 78 79 81 83 86 87 88" hashes="-1808622398 -1497048894 1122134771 -1513883870 1941627674 -544265430 1762560787 -256862515 -1674155660 -1123577489 1750242711 603450631 1317121579 -809006436 897500219 1640910964 1225216935 -385502311 263345621 1098428220 874593690 -538728210 1517482269 1640910964 -1952300359 882705933 -538728210 1517482269 -1485301789 1011385480 317609773 1431741830 -1019977952"/>
+				<StatCvg itemRef="2" elems="15 16 18 20" hashes="703811986 1776457574 699226379 -1830199577"/>
+				<StatCvg itemRef="3" elems="30 31 32 33 34" hashes="-405803477 2124808341 512115418 424413337 1745241514"/>
+			</Static>
+			<Dynamic>
+				<DynCvg itemRef="3">
+					<CtxCvg testRefs="1" elemRefs="30 31 32 33 34"/>
+				</DynCvg>
+				<DynCvg itemRef="1">
+					<CtxCvg testRefs="1" elemRefs="39 41 42 43 44 47 48 49 51 52 55 56 57 59 61 62 65 67 68 69 70 71 72 73 76 77 78 79 81 83 86 87 88"/>
+				</DynCvg>
+				<DynCvg itemRef="2">
+					<CtxCvg testRefs="1" elemRefs="15 16 18 20"/>
+				</DynCvg>
+			</Dynamic>
+		</CvgData>
+		<CvgData locRef="2">
+			<Stats>
+				<Item itemRef="1" id="e5bf02ad_parse_double_strict" name="parse_double_strict" hash="976538732"/>
+				<Item itemRef="2" id="e5bf02ad_WhomeWdanieWcpptestWcoverageWdemoWsrcWparserWc|apply_option" name="apply_option" hash="1471522126"/>
+				<Item itemRef="3" id="e5bf02ad_WhomeWdanieWcpptestWcoverageWdemoWsrcWparserWc|skip_ws" name="skip_ws" hash="67553600"/>
+				<Item itemRef="4" id="e5bf02ad_parse_csv_shipment" name="parse_csv_shipment" hash="-578858656"/>
+				<Item itemRef="5" id="e5bf02ad_parse_shipment_args" name="parse_shipment_args" hash="-1723900077"/>
+				<Item itemRef="6" id="e5bf02ad_parse_int_strict" name="parse_int_strict" hash="1542223800"/>
+				<Item itemRef="7" id="e5bf02ad_WhomeWdanieWcpptestWcoverageWdemoWsrcWparserWc|set_err" name="set_err" hash="1967394178"/>
+				<Item itemRef="8" id="e5bf02ad_WhomeWdanieWcpptestWcoverageWdemoWsrcWparserWc|split_csv" name="split_csv" hash="2128715324"/>
+				<Item itemRef="9" id="e5bf02ad_WhomeWdanieWcpptestWcoverageWdemoWsrcWparserWc|csv_flag" name="csv_flag" hash="-1815552523"/>
+			</Stats>
+			<Static>
+				<StatCvg itemRef="1" elems="21 22 23 24 26 27 28 29 31 32 33 35 36" hashes="-891932212 -1628387351 1601835995 60911655 -1026253112 1644764558 -1534366158 60911655 1202662744 281513886 -887613367 -1462548503 -1256396037"/>
+				<StatCvg itemRef="2" elems="69 70 71 73 74 75 77 78 79 80 81 83 84 86 87" hashes="-676247195 1824686748 1941627643 1178328677 1563348380 1941627643 -835685307 1944213514 -1905412128 -575452550 285112359 1698482224 1941627643 865089455 -293574617"/>
+				<StatCvg itemRef="3" elems="13 14 16" hashes="2067732775 1980169608 -1256393960"/>
+				<StatCvg itemRef="4" elems="170 172 173 175 176 177 180 181 182 183 184 187 188 189 191 192 193 195 198 199 201 202 203 205 206 207 209 210 211 213" hashes="-1353929500 1323748596 2079403137 -1967934129 -1669602763 1180993182 1612119956 1752710443 1482890873 138068162 60911655 -257972328 -1131467984 60911655 -2047096466 224073548 60911655 1118467026 -1585666227 60911655 1321481962 -976890129 60911655 1273779465 404690510 60911655 -121326472 -1376782142 60911655 -1256396037"/>
+				<StatCvg itemRef="5" elems="93 94 95 96 98 99 100 102 103 104 106 107 108 110 111 112 113 115 116 117 118 119 120 124 125 127 128 129 130 131 134" hashes="-1353929500 697149034 -2026637191 -529832102 2021465572 1796430518 60911655 -20925871 1699782953 60911655 -1878717977 1763793029 60911655 1061813539 192954349 2128813890 1161721384 1523046210 -1376014465 1633191196 1557067928 -139797651 1021470227 514058567 -1734901721 -1567605710 1964946747 189550605 818056615 285112359 -1256396037"/>
+				<StatCvg itemRef="6" elems="41 42 43 44 46 47 48 49 51 52 53 55 56" hashes="-891932212 -1628387351 1601835995 60911655 -1026253112 -1011107298 -1534366158 60911655 1202662744 281513886 60911655 -1572810227 -1256396037"/>
+				<StatCvg itemRef="7" elems="61 62" hashes="-2130143600 1980070991"/>
+				<StatCvg itemRef="8" elems="140 141 142 143 144 145 146 148 149 151" hashes="221640208 1074309012 1598381186 -360532898 759365550 -86014739 207609628 705929239 1613306397 277069308"/>
+				<StatCvg itemRef="9" elems="156 157 158 160 161 163 164" hashes="-994860306 -1897452105 60911655 -1783414616 60911655 -1462548503 -1256396037"/>
+			</Static>
+			<Dynamic>
+				<DynCvg itemRef="9">
+					<CtxCvg testRefs="1" elemRefs="156 157 158 160 163 164"/>
+				</DynCvg>
+				<DynCvg itemRef="2">
+					<CtxCvg testRefs="1" elemRefs="69 70 71 73 74 75 77 78 79 80 81 83 84 86 87"/>
+				</DynCvg>
+				<DynCvg itemRef="1">
+					<CtxCvg testRefs="1" elemRefs="21 22 23 26 27 28 29 31 32 35 36"/>
+				</DynCvg>
+				<DynCvg itemRef="6">
+					<CtxCvg testRefs="1" elemRefs="41 42 43 46 47 48 49 51 52 53 55 56"/>
+				</DynCvg>
+				<DynCvg itemRef="8">
+					<CtxCvg testRefs="1" elemRefs="140 141 142 143 144 145 146 148 149 151"/>
+				</DynCvg>
+				<DynCvg itemRef="7">
+					<CtxCvg testRefs="1" elemRefs="61 62"/>
+				</DynCvg>
+				<DynCvg itemRef="5">
+					<CtxCvg testRefs="1" elemRefs="93 94 95 96 98 99 100 102 103 104 106 107 108 110 111 112 113 115 116 117 118 119 120 124 125 127 128 129 130 131 134"/>
+				</DynCvg>
+				<DynCvg itemRef="3">
+					<CtxCvg testRefs="1" elemRefs="13 14 16"/>
+				</DynCvg>
+				<DynCvg itemRef="4">
+					<CtxCvg testRefs="1" elemRefs="170 172 173 175 176 177 180 181 182 183 184 187 188 189 191 192 193 195 201 202 203 205 209 213"/>
+				</DynCvg>
+			</Dynamic>
+		</CvgData>
+		<CvgData locRef="3">
+			<Stats>
+				<Item itemRef="1" id="c0e70b02_calculate_quote" name="calculate_quote" hash="1538579159"/>
+				<Item itemRef="2" id="c0e70b02_WhomeWdanieWcpptestWcoverageWdemoWsrcWpricingWc|volume_discount" name="volume_discount" hash="452204224"/>
+				<Item itemRef="3" id="c0e70b02_quote_status_text" name="quote_status_text" hash="1787612190"/>
+				<Item itemRef="4" id="c0e70b02_WhomeWdanieWcpptestWcoverageWdemoWsrcWpricingWc|distance_zone" name="distance_zone" hash="-1802311314"/>
+				<Item itemRef="5" id="c0e70b02_volumetric_weight_kg" name="volumetric_weight_kg" hash="317571780"/>
+				<Item itemRef="6" id="c0e70b02_print_rates" name="print_rates" hash="-460355947"/>
+				<Item itemRef="7" id="c0e70b02_WhomeWdanieWcpptestWcoverageWdemoWsrcWpricingWc|insurance_premium" name="insurance_premium" hash="258878239"/>
+				<Item itemRef="8" id="c0e70b02_WhomeWdanieWcpptestWcoverageWdemoWsrcWpricingWc|weight_tier_base" name="weight_tier_base" hash="1583535347"/>
+			</Stats>
+			<Static>
+				<StatCvg itemRef="1" elems="81 82 83 84 85 86 87 88 90 91 92 94 95 96 98 99 100 102 103 104 107 109 110 111 113 115 116 117 118 120 121 122 124 125 126 128 130 131 133 134 135 137 138" hashes="1945784878 240922312 393369999 1430866350 -982112 -785277234 1747410245 19369812 -400925300 1957309115 1941629658 2046015056 1545776577 1941629658 900511797 -1207765282 1941629658 271409141 -1908744174 1941629658 -2003460091 -1596872383 593287183 -1815696662 947764532 1998930129 1945303178 360489928 -13744311 -1522722482 1363480335 451548920 -41143195 -486598681 -866860317 1170434869 -2720763 -1199899811 -179664226 742523919 -489037647 -1933366725 -1256394022"/>
+				<StatCvg itemRef="2" elems="59 60 61 62 64" hashes="-421960150 -252923492 1617275155 -252924298 -510792327"/>
+				<StatCvg itemRef="3" elems="16 17 18 19 20 21 22" hashes="-1023545770 430224498 -87300598 348092588 -25292054 116356134 49730412"/>
+				<StatCvg itemRef="4" elems="42 43 44 45 46 47 48 49 50 52 53" hashes="-1098188009 -604573329 1888097374 -860071369 -1944631109 1888098335 2098067641 -1944628381 1888099296 -1452126177 -511039583"/>
+				<StatCvg itemRef="5" elems="11" hashes="-1136948194"/>
+				<StatCvg itemRef="6" elems="143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162" hashes="-1681016402 -265574929 1659198355 -1226500284 -272490175 -540446836 997800054 1582093289 -1270589182 -1491944368 1992835645 1109905064 -930722605 103171222 691759327 896670115 -400520639 -2109148436 -524278365 -1235742656"/>
+				<StatCvg itemRef="7" elems="70 71 73 74 76" hashes="358400968 1888347513 -245962664 514550514 986708687"/>
+				<StatCvg itemRef="8" elems="29 30 31 32 33 34 36" hashes="1066992081 1888585841 584558833 -1589728760 -1665430656 -1588715866 1349058509"/>
+			</Static>
+			<Dynamic>
+				<DynCvg itemRef="1">
+					<CtxCvg testRefs="1" elemRefs="81 82 83 84 85 86 87 88 90 91 92 94 95 96 98 99 100 102 103 104 107 109 110 111 113 115 116 117 118 120 121 122 124 125 126 128 130 131 133 134 135 137 138"/>
+				</DynCvg>
+				<DynCvg itemRef="4">
+					<CtxCvg testRefs="1" elemRefs="42 43 44 45 46 47 48 49 50 52 53"/>
+				</DynCvg>
+				<DynCvg itemRef="7">
+					<CtxCvg testRefs="1" elemRefs="70 71 73 74 76"/>
+				</DynCvg>
+				<DynCvg itemRef="5">
+					<CtxCvg testRefs="1" elemRefs="11"/>
+				</DynCvg>
+				<DynCvg itemRef="8">
+					<CtxCvg testRefs="1" elemRefs="29 30 31 32 33 34 36"/>
+				</DynCvg>
+				<DynCvg itemRef="3">
+					<CtxCvg testRefs="1" elemRefs="16 18 19 20 21"/>
+				</DynCvg>
+				<DynCvg itemRef="6">
+					<CtxCvg testRefs="1" elemRefs="143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162"/>
+				</DynCvg>
+				<DynCvg itemRef="2">
+					<CtxCvg testRefs="1" elemRefs="59 60 61 62 64"/>
+				</DynCvg>
+			</Dynamic>
+		</CvgData>
+		<CvgData locRef="4">
+			<Stats>
+				<Item itemRef="1" id="d7241007_WhomeWdanieWcpptestWcoverageWdemoWsrcWmainWc|print_quote" name="print_quote" hash="-344471072"/>
+				<Item itemRef="2" id="d7241007_WhomeWdanieWcpptestWcoverageWdemoWsrcWmainWc|print_usage" name="print_usage" hash="1923866725"/>
+				<Item itemRef="3" id="d7241007_main" name="main" hash="-712657633"/>
+				<Item itemRef="4" id="d7241007_WhomeWdanieWcpptestWcoverageWdemoWsrcWmainWc|cmd_batch" name="cmd_batch" hash="-1587268581"/>
+				<Item itemRef="5" id="d7241007_WhomeWdanieWcpptestWcoverageWdemoWsrcWmainWc|cmd_calc" name="cmd_calc" hash="629584898"/>
+			</Stats>
+			<Static>
+				<StatCvg itemRef="1" elems="37 38 39 40 41 42 43" hashes="1611256575 -191535396 1763208829 -302397146 -15989274 1000561310 -154871886"/>
+				<StatCvg itemRef="2" elems="21 22 23 24 25 26 27 28 29 30 31 32" hashes="-903928499 -1536979505 773215478 -210260206 -728992467 250248344 -113318350 2075953656 2071956365 -1670008565 -1210598107 -588437530"/>
+				<StatCvg itemRef="3" elems="78 79 80 83 84 85 87 88 90 91 92 94 95 96 98 99 100 103 104 105" hashes="2021465572 -345804949 1941627674 206332858 -559291054 -1658807919 -1143307981 -1916606570 -825745844 468058169 1941627643 1879744977 2102941398 1941627643 -1851260098 -345804949 1941627643 651829968 -570005653 -1256396006"/>
+				<StatCvg itemRef="4" elems="67 68 69 70 72 73" hashes="2021495363 844151268 1433809251 1941627674 -819319209 -1569281230"/>
+				<StatCvg itemRef="5" elems="48 49 50 51 52 53 56 57 58 59 61 62" hashes="-609703015 39144917 -1990921576 -870011540 1316796227 1941627674 -915649863 -192082419 286549552 1941627705 215958293 -1256396037"/>
+			</Static>
+			<Dynamic>
+				<DynCvg itemRef="4">
+					<CtxCvg testRefs="1" elemRefs="67 68 69 70 72 73"/>
+				</DynCvg>
+				<DynCvg itemRef="3">
+					<CtxCvg testRefs="1" elemRefs="78 79 80 83 84 85 87 88 90 91 92 94 95 96 98 99 100 103 104 105"/>
+				</DynCvg>
+				<DynCvg itemRef="2">
+					<CtxCvg testRefs="1" elemRefs="21 22 23 24 25 26 27 28 29 30 31 32"/>
+				</DynCvg>
+				<DynCvg itemRef="5">
+					<CtxCvg testRefs="1" elemRefs="48 49 50 51 52 53 56 57 58 59 61 62"/>
+				</DynCvg>
+				<DynCvg itemRef="1">
+					<CtxCvg testRefs="1" elemRefs="37 38 39 40 41 42 43"/>
+				</DynCvg>
+			</Dynamic>
+		</CvgData>
+	</CoverageData>
+</Coverage>

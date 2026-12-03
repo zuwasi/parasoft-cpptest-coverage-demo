@@ -1,0 +1,180 @@
+shipcalc 1.0.0: shipping cost calculator
+
+usage:
+  shipcalc calc <weight_kg> <distance_km> [options]
+      options: --express --fragile --insurance=<value>
+               --dims=LxWxH  (cm, for volumetric weight)
+  shipcalc batch <file.csv>
+      CSV columns:
+      weight,distance,length,width,height,express,fragile,insured_value
+  shipcalc rates
+  shipcalc help
+  shipcalc version
+shipcalc 1.0.0
+shipcalc rate card
+------------------
+Weight tiers (base price):
+  up to   1 kg : 8.00
+  up to   5 kg : 12.00
+  up to  20 kg : 25.00
+  over    20 kg: 40.00 (limit 30 kg)
+Distance zones (surcharge on base price):
+  zone A: up to    100 km : +0 %
+  zone B: up to    500 km : +25 %
+  zone C: up to   1000 km : +50 %
+  zone D: over    1000 km : +100 %
+Options:
+  --express            : multiply final price by 1.8
+  --fragile            : add 15.00 handling fee
+  --insurance=<value>  : 1.5 % fee (1 % above 1000.00)
+Volume discount on subtotal:
+  over     60.00 : 5 %
+  over    100.00 : 10 %
+Volumetric weight: l*w*h / 5000 cm3 per kg
+billable weight :     0.50 kg
+distance zone   : A
+base cost       :     8.00
+surcharges      :     0.00
+volume discount : -   0.00
+TOTAL           :     8.00
+billable weight :     1.00 kg
+distance zone   : A
+base cost       :     8.00
+surcharges      :     0.00
+volume discount : -   0.00
+TOTAL           :     8.00
+billable weight :     2.50 kg
+distance zone   : B
+base cost       :    15.00
+surcharges      :     0.00
+volume discount : -   0.00
+TOTAL           :    15.00
+billable weight :     5.00 kg
+distance zone   : B
+base cost       :    15.00
+surcharges      :     0.00
+volume discount : -   0.00
+TOTAL           :    15.00
+billable weight :     8.00 kg
+distance zone   : C
+base cost       :    37.50
+surcharges      :     0.00
+volume discount : -   0.00
+TOTAL           :    67.50
+billable weight :    15.00 kg
+distance zone   : C
+base cost       :    37.50
+surcharges      :    15.00
+volume discount : -   0.00
+TOTAL           :    52.50
+billable weight :    22.00 kg
+distance zone   : D
+base cost       :    80.00
+surcharges      :    27.00
+volume discount : -  10.70
+TOTAL           :   173.34
+billable weight :    27.00 kg
+distance zone   : A
+base cost       :    40.00
+surcharges      :    30.00
+volume discount : -   3.50
+TOTAL           :    66.50
+billable weight :    24.00 kg
+distance zone   : B
+base cost       :    50.00
+surcharges      :     0.00
+volume discount : -   0.00
+TOTAL           :    50.00
+billable weight :    12.00 kg
+distance zone   : B
+base cost       :    31.25
+surcharges      :    15.00
+volume discount : -   0.00
+TOTAL           :    46.25
+billable weight :    12.00 kg
+distance zone   : B
+base cost       :    31.25
+surcharges      :    10.01
+volume discount : -   0.00
+TOTAL           :    41.26
+billable weight :    20.00 kg
+distance zone   : D
+base cost       :    50.00
+surcharges      :    15.00
+volume discount : -   3.25
+TOTAL           :    61.75
+error: missing arguments: need weight and distance
+usage: shipcalc calc <weight_kg> <distance_km> [options]
+error: bad weight: 'abc'
+usage: shipcalc calc <weight_kg> <distance_km> [options]
+error: bad distance: 'xyz'
+usage: shipcalc calc <weight_kg> <distance_km> [options]
+error: invalid weight
+error: invalid weight
+error: overweight (limit is 30.0 kg)
+error: invalid distance
+error: bad insurance value: 'abc'
+usage: shipcalc calc <weight_kg> <distance_km> [options]
+error: invalid insured value
+error: unknown option: '--bogus'
+usage: shipcalc calc <weight_kg> <distance_km> [options]
+error: bad dimensions: 'big'
+usage: shipcalc calc <weight_kg> <distance_km> [options]
+error: unknown command 'frobnicate'
+shipcalc 1.0.0: shipping cost calculator
+
+usage:
+  shipcalc calc <weight_kg> <distance_km> [options]
+      options: --express --fragile --insurance=<value>
+               --dims=LxWxH  (cm, for volumetric weight)
+  shipcalc batch <file.csv>
+      CSV columns:
+      weight,distance,length,width,height,express,fragile,insured_value
+  shipcalc rates
+  shipcalc help
+  shipcalc version
+shipcalc 1.0.0: shipping cost calculator
+
+usage:
+  shipcalc calc <weight_kg> <distance_km> [options]
+      options: --express --fragile --insurance=<value>
+               --dims=LxWxH  (cm, for volumetric weight)
+  shipcalc batch <file.csv>
+      CSV columns:
+      weight,distance,length,width,height,express,fragile,insured_value
+  shipcalc rates
+  shipcalc help
+  shipcalc version
+error: bad weight: '1e999'
+usage: shipcalc calc <weight_kg> <distance_km> [options]
+error: bad distance: '1e-999'
+usage: shipcalc calc <weight_kg> <distance_km> [options]
+row   5: OK  billable   0.50 kg  zone A  price     8.00  (base    8.00, surcharges   0.00, discount -  0.00)
+row   6: OK  billable   1.00 kg  zone A  price     8.00  (base    8.00, surcharges   0.00, discount -  0.00)
+row   9: OK  billable   2.50 kg  zone B  price    15.00  (base   15.00, surcharges   0.00, discount -  0.00)
+row  10: OK  billable   5.00 kg  zone B  price    15.00  (base   15.00, surcharges   0.00, discount -  0.00)
+row  11: OK  billable   8.00 kg  zone C  price    67.50  (base   37.50, surcharges   0.00, discount -  0.00, express)
+row  12: OK  billable  15.00 kg  zone C  price    52.50  (base   37.50, surcharges  15.00, discount -  0.00)
+row  15: OK  billable  22.00 kg  zone D  price   173.34  (base   80.00, surcharges  27.00, discount - 10.70, express)
+row  18: OK  billable  27.00 kg  zone A  price    66.50  (base   40.00, surcharges  30.00, discount -  3.50)
+row  21: OK  billable  24.00 kg  zone B  price    50.00  (base   50.00, surcharges   0.00, discount -  0.00)
+row  24: OK  billable  12.00 kg  zone B  price    46.25  (base   31.25, surcharges  15.00, discount -  0.00)
+row  25: OK  billable  12.00 kg  zone B  price    41.26  (base   31.25, surcharges  10.01, discount -  0.00)
+row  28: REJECTED  (overweight (limit is 30.0 kg))
+row  29: REJECTED  (invalid weight)
+row  30: REJECTED  (invalid distance)
+row  33: PARSE ERROR  (bad weight: 'not-a-number')
+row  34: PARSE ERROR  (bad express flag: 'maybe')
+row  35: PARSE ERROR  (expected 8 comma-separated fields)
+row  36: OK  billable   4.00 kg  zone A  price    12.00  (base   12.00, surcharges   0.00, discount -  0.00)
+row  37: PARSE ERROR  (bad express flag: '1.5')
+row  38: PARSE ERROR  (bad express flag: '99999999999999999999')
+row  39: PARSE ERROR  (bad distance: '1e999')
+---- batch summary ----
+rows processed : 21
+quoted         : 12
+rejected       : 9
+skipped        : 18
+error: cannot open batch file 'data/no_such_file.csv'
+error: missing batch file path
+usage: shipcalc batch <file.csv>
