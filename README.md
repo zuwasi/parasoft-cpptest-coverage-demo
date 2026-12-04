@@ -14,6 +14,9 @@ C/C++test application-coverage workflow from the command line on Linux:
 Everything ships with the project: the sample application, the CMake
 coverage integration file, and scripts that run each step.
 
+**Narrated demo (2:15)**: [watch on YouTube](https://www.youtube.com/watch?v=LAkwX7W4yjM)
+or open `docs/video/parasoft-coverage-linux-demo.mp4` in this repository.
+
 ```
                        instrumented build                run with inputs
   C sources ──> cmake ──────────────> shipcalc ──> ./shipcalc calc 2.5 240

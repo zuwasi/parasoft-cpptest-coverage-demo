@@ -1,8 +1,8 @@
 # YouTube upload package
 
-Everything below is ready to paste into YouTube Studio at https://www.youtube.com/upload.
-Upload `parasoft-coverage-linux-demo.mp4` (2:15, 1920x1080) and set the thumbnail to
-`youtube-thumbnail.jpg` (same folder). Nothing here is auto-posted; you upload and publish.
+The demo video is now live on YouTube: https://www.youtube.com/watch?v=LAkwX7W4yjM
+
+Everything below was used to publish it; keep it for future re-uploads or edits.
 
 ## Title (pick one)
 
